@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piyora BrewHouse - Account Page</title>
+    <link rel="stylesheet" href="css/account.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  
+  <!-- Navbar Section -->
+  <div class="navbar">
+    <div class="logo">
+      <h2>Piyora BrewHouse</h2>
+    </div>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- Main Section  -->
+  <div class="form-container">
+    <h2>Create Your Piyora BrewHouse Account</h2>
+    <p class="subtitle">Join Brew Bliss and start your flavorful journey ☕</p>
+
+    <form id="registerForm">
+      <input type="text" placeholder="Full Name" name="name" required>
+      <input type="email" placeholder="Email Address" name="email" required>
+      <input type="password" placeholder="Create Password" name="password" required>
+      <button type="submit">Get Started</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // prevent real form submission
+
+      // simulate saving the data (in real site it goes to backend)
+      alert("Account created successfully! 🎉");
+
+      // now redirect to main page
+      window.location.href = "main.html";
+    });
+  </script>
+
+  <!-- Footer Section -->
+  <div class="footer">
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>
+        Piyora BrewHouse<br>
+        📍 Pimpri, Pune<br>
+        📞 +91 0101010101<br>
+        📧 contact@piyorabrew.com
+      </p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-section">
+      <h3>Connect With Us</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
